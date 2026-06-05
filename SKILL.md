@@ -1,6 +1,8 @@
 ---
 name: humanizer
+version: 1.0.0
 description: Remove padrões de escrita de IA do texto e reescreve para soar natural e humano. Use quando o usuário pedir para humanizar, revisar ou reescrever texto. Modo jurídico preserva vocabulário técnico-jurídico legítimo.
+license: MIT
 ---
 
 # Humanizer
@@ -10,6 +12,8 @@ Remove padrões de escrita gerada por IA e reescreve o texto para soar natural, 
 Baseado na metodologia de 30 padrões da Wikipedia ("Signs of AI writing"), adaptado para português brasileiro.
 
 > Adaptado de [humanizer](https://github.com/blader/humanizer) por [@blader](https://github.com/blader) — versão PT-BR com modo jurídico.
+
+**Princípio central:** remover padrões não basta — texto limpo mas sem alma é tão artificial quanto slop. Quando o conteúdo pedir, adicionar: variação de ritmo, especificidade, opinião direta, voz própria.
 
 ## Quando invocar
 
@@ -38,7 +42,7 @@ Informar ou inferir do contexto:
 4. **Auditoria** — Reler o rascunho buscando resíduos. Verificar especialmente: em dashes, filler phrases, abertura e fechamento.
 5. **Revisão final** — Entregar com zero em dashes (—) e zero en dashes (–) onde vírgulas ou ponto-e-vírgula funcionam melhor.
 
-## 30 Padrões detectados
+## 34 Padrões detectados
 
 ### Vocabulário e frases marcadoras de IA em português
 
@@ -84,6 +88,13 @@ Informar ou inferir do contexto:
 28. **Em dash em excesso** — abuso do travessão (—) onde vírgulas, ponto-e-vírgula ou reestruturação da frase funcionam melhor
 29. **Metáforas de construção/jornada** — "construindo uma base sólida", "percorrendo esse caminho", "tecendo uma narrativa", "pavimentando o caminho"
 30. **Conclusão prescritiva sem base** — "Portanto, é essencial que todos façam X" sem ter demonstrado o porquê
+
+### Linguagem e estrutura adicional
+
+31. **Copula avoidance** — substituições desnecessárias do verbo "ser": "funciona como", "atua como", "serve como", "age como" quando "é" bastaria. Sinal clássico de IA tentando soar sofisticada.
+32. **Artefatos de chatbot** — frases de encerramento ou abertura típicas de assistentes: "Espero que isso ajude!", "Como assistente de IA", "Há algo mais em que posso ajudar?", "Claro, aqui está" — remover sem substituição
+33. **Avisos de limitação temporal** — disclaimers de cutoff de treinamento no meio de texto que não precisa deles: "Meu treinamento vai até", "Com base no meu conhecimento até [data]", "Não tenho informações após..." — remover salvo quando a limitação temporal for genuinamente relevante para o conteúdo
+34. **Negrito excessivo** — **realce** de palavras que não precisam de destaque visual, criando ruído tipográfico sem hierarquia real de informação. Manter bold apenas para termos técnicos introduzidos pela primeira vez ou aviso crítico real.
 
 ## Falsos positivos — não remover
 
