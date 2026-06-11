@@ -31,7 +31,7 @@ No modo `legal`, preserva vocabulário técnico-jurídico legítimo ("outrossim"
 **Via gh CLI** (requer [GitHub CLI](https://cli.github.com/) 2.90.0+):
 
 ```bash
-gh skill install [usuario]/humanizer-ptbr humanizer
+gh skill install cfoschiera/humanizer-ptbr humanizer
 ```
 
 **Manual:**
@@ -39,7 +39,7 @@ gh skill install [usuario]/humanizer-ptbr humanizer
 ```bash
 mkdir -p ~/.claude/skills/humanizer
 curl -o ~/.claude/skills/humanizer/SKILL.md \
-  https://raw.githubusercontent.com/[usuario]/humanizer-ptbr/main/SKILL.md
+  https://raw.githubusercontent.com/cfoschiera/humanizer-ptbr/main/SKILL.md
 ```
 
 ## Uso
